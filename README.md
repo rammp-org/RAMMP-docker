@@ -68,7 +68,7 @@ docker pull ghcr.io/rammp-org/rammp-cuda:humble   # latest CUDA base
 Or reference it in a module's `Dockerfile`:
 
 ```dockerfile
-FROM ghcr.io/rammp-org/rammp-cuda:1.0.0-jp6
+FROM ghcr.io/rammp-org/rammp-cuda:2.4.0-jp6
 ```
 
 ## The two images
@@ -104,7 +104,7 @@ Jetson-specific wheels with ones that cannot drive the GPU.
 
 ```bash
 docker run --rm --runtime nvidia --network host --ipc host \
-  ghcr.io/rammp-org/rammp-cuda:1.0.0-jp6
+  ghcr.io/rammp-org/rammp-cuda:2.4.0-jp6
 ```
 
 - `--runtime nvidia` — required for every `rammp-cuda` image (see above).
@@ -196,8 +196,8 @@ acceptable only because the robot contract changes rarely.
 git clone https://github.com/rammp-org/RAMMP-docker.git
 cd RAMMP-docker
 
-make base          # rammp-base:1.0.0-jp6 (+ :humble)
-make cuda          # rammp-cuda:1.0.0-jp6 (+ :humble)
+make base          # rammp-base:2.4.0-jp6 (+ :humble)
+make cuda          # rammp-cuda:2.4.0-jp6 (+ :humble)
 make test          # smoke-test both images
 ```
 
